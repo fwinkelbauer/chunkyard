@@ -36,7 +36,7 @@ public sealed class FlagConsumerTests
         var success = consumer.TryStrings("--list", "info", out var actual);
 
         Assert.IsTrue(success);
-        CollectionAssert.AreEqual(expected, actual);
+        Assert.AreSequenceEqual(expected, actual);
     }
 
     [TestMethod]
@@ -53,7 +53,7 @@ public sealed class FlagConsumerTests
             expected);
 
         Assert.IsTrue(success);
-        CollectionAssert.AreEqual(expected, actual);
+        Assert.AreSequenceEqual(expected, actual);
     }
 
     [TestMethod]
@@ -65,10 +65,10 @@ public sealed class FlagConsumerTests
             ("--list", expected));
 
         Assert.IsTrue(consumer.TryStrings("--list", "info", out var actual1));
-        CollectionAssert.AreEqual(expected, actual1);
+        Assert.AreSequenceEqual(expected, actual1);
 
         Assert.IsTrue(consumer.TryStrings("--list", "info", out var actual2));
-        CollectionAssert.AreEqual(expected, actual2);
+        Assert.AreSequenceEqual(expected, actual2);
     }
 
     [TestMethod]

@@ -297,7 +297,7 @@ public sealed class FastCdcTests
             actualBytes.AddRange(chunk);
         }
 
-        CollectionAssert.AreEqual(expectedChunkSizes, actualChunkSizes);
-        CollectionAssert.AreEqual(ExpectedBytes, actualBytes);
+        Assert.AreSequenceEqual(expectedChunkSizes, actualChunkSizes);
+        Assert.AreSequenceEqual(ExpectedBytes, actualBytes);
     }
 }

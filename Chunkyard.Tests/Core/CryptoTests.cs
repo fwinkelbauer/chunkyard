@@ -14,8 +14,8 @@ public sealed class CryptoTests
         var encrypted = crypto.Encrypt(plain);
         var decrypted = crypto.Decrypt(encrypted);
 
-        CollectionAssert.AreNotEqual(plain, encrypted);
-        CollectionAssert.AreEqual(plain, decrypted);
+        Assert.AreNotSequenceEqual(plain, encrypted);
+        Assert.AreSequenceEqual(plain, decrypted);
     }
 
     [TestMethod]
@@ -37,7 +37,7 @@ public sealed class CryptoTests
 
         var plain = "Hello!"u8;
 
-        CollectionAssert.AreEqual(
+        Assert.AreSequenceEqual(
             crypto.Encrypt(plain),
             crypto.Encrypt(plain));
     }

@@ -12,7 +12,7 @@ public sealed class SnapshotStoreTests
         var snapshotId = snapshotStore.StoreSnapshot(blobSystem);
         var snapshot = snapshotStore.GetSnapshot(snapshotId);
 
-        CollectionAssert.AreEqual(
+        Assert.AreSequenceEqual(
             blobSystem.ListBlobs(),
             snapshot.BlobReferences.Select(br => br.Blob).ToArray());
     }
@@ -35,7 +35,7 @@ public sealed class SnapshotStoreTests
         var snapshot1 = snapshotStore.GetSnapshot(snapshotId1);
         var snapshot2 = snapshotStore.GetSnapshot(snapshotId2);
 
-        CollectionAssert.AreEqual(
+        Assert.AreSequenceEqual(
             snapshot1.BlobReferences.Where(br => Equals(br.Blob, sharedBlob)).ToArray(),
             snapshot2.BlobReferences.Where(br => Equals(br.Blob, sharedBlob)).ToArray());
     }
@@ -134,7 +134,7 @@ public sealed class SnapshotStoreTests
         var snapshotId = snapshotStore.StoreSnapshot(inputBlobSystem);
         snapshotStore.RestoreSnapshot(outputBlobSystem, snapshotId);
 
-        CollectionAssert.AreEqual(
+        Assert.AreSequenceEqual(
             inputBlobSystem.ToDictionary(),
             outputBlobSystem.ToDictionary());
     }
@@ -149,7 +149,7 @@ public sealed class SnapshotStoreTests
         var snapshotId = snapshotStore.StoreSnapshot(inputBlobSystem);
         snapshotStore.RestoreSnapshot(outputBlobSystem, snapshotId);
 
-        CollectionAssert.AreEqual(
+        Assert.AreSequenceEqual(
             inputBlobSystem.ToDictionary(),
             outputBlobSystem.ToDictionary());
     }
@@ -208,7 +208,7 @@ public sealed class SnapshotStoreTests
             snapshotStore.StoreSnapshot(blobSystem)
         };
 
-        CollectionAssert.AreEqual(
+        Assert.AreSequenceEqual(
             snapshotIds,
             snapshotStore.ListSnapshotIds());
     }
