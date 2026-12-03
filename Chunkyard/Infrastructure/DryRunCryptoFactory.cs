@@ -1,8 +1,8 @@
 namespace Chunkyard.Infrastructure;
 
 /// <summary>
-/// A <see cref="ICryptoFactory"/> decorator that generates a password for empty
-/// repositories.
+/// An <see cref="ICryptoFactory"/> decorator that generates a password for
+/// empty repositories.
 /// </summary>
 public sealed class DryRunCryptoFactory : ICryptoFactory
 {

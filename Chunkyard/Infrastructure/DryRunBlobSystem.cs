@@ -1,7 +1,7 @@
 namespace Chunkyard.Infrastructure;
 
 /// <summary>
-/// A <see cref="IBlobSystem"/> decorator that doesn't retrieve or store data.
+/// An <see cref="IBlobSystem"/> decorator that doesn't retrieve or store data.
 /// </summary>
 public sealed class DryRunBlobSystem : IBlobSystem
 {

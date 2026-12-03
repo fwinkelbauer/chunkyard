@@ -1,7 +1,7 @@
 namespace Chunkyard.Tests.Core;
 
 [TestClass]
-public sealed class SerializeTests
+public sealed class SerializerTests
 {
     [TestMethod]
     public void Serialize_Can_Convert_Snapshot()

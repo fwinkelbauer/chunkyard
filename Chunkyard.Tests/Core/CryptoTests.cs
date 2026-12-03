@@ -43,7 +43,7 @@ public sealed class CryptoTests
     }
 
     [TestMethod]
-    public void Constructor_Throws_On_EmptyPassword()
+    public void Constructor_Throws_On_Empty_Password()
     {
         _ = Assert.Throws<ArgumentException>(
             () => Some.Crypto(""));

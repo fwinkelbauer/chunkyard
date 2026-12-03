@@ -1,8 +1,8 @@
 namespace Chunkyard.Infrastructure;
 
 /// <summary>
-/// A <see cref="ICryptoFactory"/> implementation that creates crypto keys based
-/// on console input.
+/// An <see cref="ICryptoFactory"/> implementation that creates crypto keys
+/// based on console input.
 /// </summary>
 internal sealed class ConsoleCryptoFactory : ICryptoFactory
 {

@@ -69,10 +69,10 @@ public sealed record Args(
             }
         }
 
-        var flagsCasted = flags.ToDictionary(
+        var flagsCast = flags.ToDictionary(
             pair => pair.Key,
             IReadOnlyCollection<string> (pair) => pair.Value);
 
-        return new Args(string.Join(' ', commandWords), flagsCasted);
+        return new Args(string.Join(' ', commandWords), flagsCast);
     }
 }

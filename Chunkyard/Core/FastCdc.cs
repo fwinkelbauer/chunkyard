@@ -1,7 +1,7 @@
 namespace Chunkyard.Core;
 
 /// <summary>
-/// A C# port of the Rust crate fastcdc-rc found here:
+/// A C# port of the Rust crate fastcdc-rs found here:
 ///
 /// https://github.com/nlfiedler/fastcdc-rs
 /// https://www.usenix.org/system/files/conference/atc16/atc16-paper-xia.pdf

@@ -6,9 +6,9 @@ Chunkyard is a backup application which stores files in an encrypted content add
 
 * Goals
 
-- Cross platform support. Chunkyard ships as a standalone binary that doesn't need a .NET runtime installed on your computer
+- Cross-platform support. Chunkyard ships as a standalone binary that doesn't need a .NET runtime installed on your computer
 - Favour simplicity and readability over features and elaborate performance tricks
-- Strong symmetric encryption (Advanced Encryption Standard Galois/Counter Mode using a 256 bit key)
+- Strong symmetric encryption (Advanced Encryption Standard Galois/Counter Mode using a 256-bit key)
 - Ability to copy from/to other repositories
 - Verifiable backups
 - No third-party dependencies
@@ -36,7 +36,7 @@ chunkyard
 # Learn more about the store command
 chunkyard store --help
 
-# See which files chunkyard would backup
+# See which files chunkyard would back up
 chunkyard store --repository 'MyBackup' --directory 'Music' 'Pictures' 'Videos' --dry-run
 
 # Store a backup
@@ -63,13 +63,13 @@ chunkyard remove --repository 'MyBackup' --snapshot 0
 
 *** Concepts
 
-- *Blob:* Binary data (for example the content of a file) with some meta data
+- *Blob:* Binary data (for example the content of a file) with some metadata
 - *Snapshot:* A set of BlobReferences. It describes the current state of a set of Blobs at a specific point in time
 - *Repository:* A store which Chunkyard uses to persist data
 - *Chunk:* An encrypted piece of a Blob or a Snapshot
 - *Chunk ID:* A hash address that retrieves Chunks
-- *BlobReference:* Contains Chunk IDs and meta data that restore a Blob
-- *SnapshotReference:* Contains Chunk IDs and meta data that restore a Snapshot
+- *BlobReference:* Contains Chunk IDs and metadata that restore a Blob
+- *SnapshotReference:* Contains Chunk IDs and metadata that restore a Snapshot
 
 *** Main components
 
